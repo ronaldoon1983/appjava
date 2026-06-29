@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "sistema-chamada-clinica",
+    "slug": "sistema-chamada-clinica",
+    "version": "1.0.0",
+    "scheme": "sistemachamada",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ronaldoon.sistemachamadaclinica",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.ronaldoon.sistemachamadaclinica",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b0f4d1ba-63b6-42c2-acfc-52125017274d"
+      }
+    },
+    "owner": "ronaldoon"
+  }
+}
